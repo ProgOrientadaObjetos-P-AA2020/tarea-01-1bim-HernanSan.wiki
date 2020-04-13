@@ -24,9 +24,7 @@
 
 ![](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-01-1bim-HernanSan/blob/master/6.png)
 
-# Funciones de UML
-
-* Permite crear una gran variedad de mapas y diagramas: diagramas de flujo, circuitos eléctricos, puzles, redes, cronogramas, etc.
+# Funciones de Dia
 
 * Es un programa ligero que no requiere grandes prestaciones. Funciona ágilmente en la mayoría de ordenadores.
 
@@ -34,6 +32,6 @@
 
 * Permite exportar los archivos a distintos formatos
 
-## UML
+## Funciones Dia-UML
 
 Es el lenguaje de modelado de sistemas de software más conocido y utilizado en la actualidad. Es un lenguaje gráfico para visualizar, especificar, construir y documentar un sistema. UML ofrece un estándar para describir un "plano" del sistema, incluyendo aspectos conceptuales tales como procesos de negocio, funciones del sistema, y aspectos concretos como expresiones de lenguajes de programación, esquemas de bases de datos y compuestos reciclados.
